@@ -1,0 +1,10 @@
+import math
+a=int(input())
+b=int(input())
+c=int(input())
+cosA=(b**2+c**2-a**2)/(2*b*c)
+cosB=(c**2+a**2-b**2)/(2*a*c)
+cosC=(b**2+a**2-c**2)/(2*b*a)
+print(math.degrees(math.acos(cosA)))
+print(math.degrees(math.acos(cosB)))
+print(math.degrees(math.acos(cosC)))
